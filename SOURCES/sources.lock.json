@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "checkpolicy-3.8.1.tar.gz",
+      "gost12": "701240c0044ae079fc2fe51502aee4d0787dd2f2b1aebb7e0fc833e7860b69a8",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "checkpolicy-3.8.1.tar.gz",
+      "remote_url": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/checkpolicy-3.8.1.tar.gz",
+      "sha256": "7b477c516e2693d8b6c511386323177f1d7db51c2e04eb6d0de8ca2b36120e5d",
+      "size": 76246,
+      "token": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/checkpolicy-3.8.1.tar.gz",
+      "wanted": "checkpolicy-3.8.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "checkpolicy",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.8.1-1",
+    "name": "checkpolicy",
+    "release": "1",
+    "version": "3.8.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "checkpolicy.spec",
+    "gost12": "44c99234231fa45a9bc29c240e1df81bb84889e6ab6719bd0401cedd49cce663",
+    "preprocessed_sha256": "7dfbdce43a10b05a06ff857f9a547030c16c280314f7a792665886ff1abfc80f",
+    "sha256": "4433ff2e15771ae36bedc79a738572e158b85a32b79b2cd3048da0bdefefe1ed"
+  }
+}

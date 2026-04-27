@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:selinuxproject:selinux:*:*:*:*:*:*:*:*",
+      "reason": "github SELinuxProject/selinux"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:checkpolicy:checkpolicy:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "bison",
+      "libsemanage-devel = 3.8.1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/checkpolicy@3.8.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c4b7feedb8f5c9eadef83f59d5d6d39188881a2b4bef780b884f1979efcd5517",
+  "metadata_format": 2,
+  "package_dir": "checkpolicy",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/checkpolicy.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "checkpolicy-3.8.1.tar.gz",
+        "gost12": "701240c0044ae079fc2fe51502aee4d0787dd2f2b1aebb7e0fc833e7860b69a8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "checkpolicy-3.8.1.tar.gz",
+        "remote_url": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/checkpolicy-3.8.1.tar.gz",
+        "sha256": "7b477c516e2693d8b6c511386323177f1d7db51c2e04eb6d0de8ca2b36120e5d",
+        "size": 76246,
+        "token": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/checkpolicy-3.8.1.tar.gz",
+        "wanted": "checkpolicy-3.8.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.8.1-1",
+    "gost12": "44c99234231fa45a9bc29c240e1df81bb84889e6ab6719bd0401cedd49cce663",
+    "license": "GPL-2.0-only",
+    "name_tag": "checkpolicy",
+    "preprocessed_sha256": "7dfbdce43a10b05a06ff857f9a547030c16c280314f7a792665886ff1abfc80f",
+    "release": "1",
+    "sha256": "4433ff2e15771ae36bedc79a738572e158b85a32b79b2cd3048da0bdefefe1ed",
+    "summary": "SELinux policy compiler",
+    "url": "https://github.com/SELinuxProject/selinux/wiki",
+    "version": "3.8.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "SELinuxProject/selinux"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

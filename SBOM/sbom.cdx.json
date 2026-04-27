@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/SELinuxProject/selinux/wiki"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "checkpolicy",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "checkpolicy"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.8.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4433ff2e15771ae36bedc79a738572e158b85a32b79b2cd3048da0bdefefe1ed"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c4b7feedb8f5c9eadef83f59d5d6d39188881a2b4bef780b884f1979efcd5517"
+        }
+      ],
+      "purl": "pkg:rpm/checkpolicy@3.8.1-1",
+      "type": "library",
+      "version": "3.8.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7b477c516e2693d8b6c511386323177f1d7db51c2e04eb6d0de8ca2b36120e5d"
+        }
+      ],
+      "name": "checkpolicy-3.8.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/checkpolicy-3.8.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "checkpolicy-3.8.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/SELinuxProject/selinux/wiki"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "checkpolicy",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "checkpolicy"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.8.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4433ff2e15771ae36bedc79a738572e158b85a32b79b2cd3048da0bdefefe1ed"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c4b7feedb8f5c9eadef83f59d5d6d39188881a2b4bef780b884f1979efcd5517"
+        }
+      ],
+      "purl": "pkg:rpm/checkpolicy@3.8.1-1",
+      "type": "library",
+      "version": "3.8.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

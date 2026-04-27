@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "checkpolicy",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.8.1-1",
+        "old": "3.8.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "checkpolicy",
+        "old": "checkpolicy"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.8.1",
+        "old": "3.8.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "checkpolicy-3.8.1.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "4433ff2e15771ae36bedc79a738572e158b85a32b79b2cd3048da0bdefefe1ed",
+      "exists_in_core": true,
+      "new_sha256": "4433ff2e15771ae36bedc79a738572e158b85a32b79b2cd3048da0bdefefe1ed",
+      "old_lock_sha256": "4433ff2e15771ae36bedc79a738572e158b85a32b79b2cd3048da0bdefefe1ed"
+    },
+    "spec_file": "checkpolicy.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "checkpolicy",
+  "run_id": "20260427T175349Z"
+}
